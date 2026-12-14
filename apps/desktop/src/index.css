@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Web 版（apps/web/src/index.css）と同じ色 */
+@theme {
+  --color-paper: #fafaf8;
+  --color-ink: #171717;
+  --color-muted: #737373;
+  --color-line: #e5e5e5;
+  --color-accent: #234e49;
+  --color-wash: #edf2ee;
+  --color-error: #a23832;
+  --font-serif: Georgia, "Hiragino Mincho ProN", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif;
+}
+
+body {
+  @apply bg-paper text-ink antialiased;
+  font-family: var(--font-sans);
+}
+
+button {
+  cursor: pointer;
+}
