@@ -9,7 +9,9 @@
     "start": "pnpm --filter @tadori/mobile start",
     "typecheck": "pnpm -r typecheck",
     "test": "pnpm -r test",
-    "build": "pnpm -r build"
+    "build": "pnpm -r build",
+    "desktop": "pnpm --filter @tadori/desktop app",
+    "build:desktop": "pnpm --filter @tadori/desktop build:app"
   },
   "packageManager": "pnpm@10.30.2"
 }

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Mac App Store に出すにはサンドボックスが要る -->
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+	<!-- 利用者がダイアログで選んだフォルダだけを読み書きする -->
+	<key>com.apple.security.files.user-selected.read-write</key>
+	<true/>
+	<!-- 選んだフォルダの許可を、次の起動でも使う -->
+	<key>com.apple.security.files.bookmarks.app-scope</key>
+	<true/>
+	<!-- 画面（WebKit）がアプリの中の画面を読み込むのに要る。外への通信には使わない -->
+	<key>com.apple.security.network.client</key>
+	<true/>
+</dict>
+</plist>
